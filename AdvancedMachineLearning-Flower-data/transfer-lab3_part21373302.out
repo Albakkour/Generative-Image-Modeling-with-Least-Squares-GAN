@@ -1,0 +1,165 @@
+Epoch 1/41, Batch 0, Loss D: 0.2520, Loss G: 0.2475
+Epoch 1/41, Batch 100, Loss D: 0.0437, Loss G: 0.6441
+Epoch 1/41, Batch 200, Loss D: 0.0087, Loss G: 0.8300
+FID at epoch 0: 395.58
+Epoch 2/41, Batch 0, Loss D: 0.0056, Loss G: 0.8615
+Epoch 2/41, Batch 100, Loss D: 0.0092, Loss G: 0.8369
+Epoch 2/41, Batch 200, Loss D: 0.0046, Loss G: 0.8713
+FID at epoch 1: 338.58
+Epoch 3/41, Batch 0, Loss D: 0.0041, Loss G: 0.8989
+Epoch 3/41, Batch 100, Loss D: 0.0022, Loss G: 0.9209
+Epoch 3/41, Batch 200, Loss D: 0.0032, Loss G: 0.8799
+FID at epoch 2: 277.25
+Epoch 4/41, Batch 0, Loss D: 0.0009, Loss G: 0.9316
+Epoch 4/41, Batch 100, Loss D: 0.0004, Loss G: 0.9546
+Epoch 4/41, Batch 200, Loss D: 0.0004, Loss G: 0.9772
+FID at epoch 3: 276.67
+Epoch 5/41, Batch 0, Loss D: 0.0003, Loss G: 0.9697
+Epoch 5/41, Batch 100, Loss D: 0.0002, Loss G: 0.9757
+Epoch 5/41, Batch 200, Loss D: 0.0001, Loss G: 0.9782
+FID at epoch 4: 303.24
+Epoch 6/41, Batch 0, Loss D: 0.0001, Loss G: 0.9782
+Epoch 6/41, Batch 100, Loss D: 0.0001, Loss G: 0.9827
+Epoch 6/41, Batch 200, Loss D: 0.0001, Loss G: 0.9854
+FID at epoch 5: 323.22
+Epoch 7/41, Batch 0, Loss D: 0.0001, Loss G: 0.9777
+Epoch 7/41, Batch 100, Loss D: 0.0001, Loss G: 0.9824
+Epoch 7/41, Batch 200, Loss D: 0.0001, Loss G: 0.9781
+FID at epoch 6: 389.07
+Epoch 8/41, Batch 0, Loss D: 0.0001, Loss G: 0.9819
+Epoch 8/41, Batch 100, Loss D: 0.0032, Loss G: 0.8705
+Epoch 8/41, Batch 200, Loss D: 0.0020, Loss G: 0.8980
+FID at epoch 7: 318.70
+Epoch 9/41, Batch 0, Loss D: 0.0211, Loss G: 0.8421
+Epoch 9/41, Batch 100, Loss D: 0.0067, Loss G: 0.8936
+Epoch 9/41, Batch 200, Loss D: 0.0012, Loss G: 0.9505
+FID at epoch 8: 305.47
+Epoch 10/41, Batch 0, Loss D: 0.0373, Loss G: 0.8647
+Epoch 10/41, Batch 100, Loss D: 0.0027, Loss G: 0.9214
+Epoch 10/41, Batch 200, Loss D: 0.0207, Loss G: 0.7495
+FID at epoch 9: 268.38
+Epoch 11/41, Batch 0, Loss D: 0.0218, Loss G: 0.8181
+Epoch 11/41, Batch 100, Loss D: 0.0124, Loss G: 0.8309
+Epoch 11/41, Batch 200, Loss D: 0.0015, Loss G: 0.9502
+FID at epoch 10: 296.17
+Epoch 12/41, Batch 0, Loss D: 0.0044, Loss G: 0.9143
+Epoch 12/41, Batch 100, Loss D: 0.0083, Loss G: 0.9686
+Epoch 12/41, Batch 200, Loss D: 0.0001, Loss G: 0.9827
+FID at epoch 11: 282.11
+Epoch 13/41, Batch 0, Loss D: 0.0012, Loss G: 0.9961
+Epoch 13/41, Batch 100, Loss D: 0.0337, Loss G: 0.8081
+Epoch 13/41, Batch 200, Loss D: 0.0012, Loss G: 0.9605
+FID at epoch 12: 230.65
+Epoch 14/41, Batch 0, Loss D: 0.0085, Loss G: 0.9202
+Epoch 14/41, Batch 100, Loss D: 0.0291, Loss G: 0.8390
+Epoch 14/41, Batch 200, Loss D: 0.0528, Loss G: 0.9570
+FID at epoch 13: 266.33
+Epoch 15/41, Batch 0, Loss D: 0.0044, Loss G: 0.9532
+Epoch 15/41, Batch 100, Loss D: 0.1733, Loss G: 0.6434
+Epoch 15/41, Batch 200, Loss D: 0.0354, Loss G: 0.8039
+FID at epoch 14: 248.74
+Epoch 16/41, Batch 0, Loss D: 0.0520, Loss G: 0.9185
+Epoch 16/41, Batch 100, Loss D: 0.0156, Loss G: 0.8679
+Epoch 16/41, Batch 200, Loss D: 0.0125, Loss G: 0.8341
+FID at epoch 15: 267.66
+Epoch 17/41, Batch 0, Loss D: 0.0057, Loss G: 0.9629
+Epoch 17/41, Batch 100, Loss D: 0.0506, Loss G: 0.6951
+Epoch 17/41, Batch 200, Loss D: 0.0084, Loss G: 0.9013
+FID at epoch 16: 225.51
+Epoch 18/41, Batch 0, Loss D: 0.0053, Loss G: 0.8762
+Epoch 18/41, Batch 100, Loss D: 0.0109, Loss G: 0.8460
+Epoch 18/41, Batch 200, Loss D: 0.0572, Loss G: 0.6281
+FID at epoch 17: 217.17
+Epoch 19/41, Batch 0, Loss D: 0.0658, Loss G: 0.7287
+Epoch 19/41, Batch 100, Loss D: 0.1535, Loss G: 0.8368
+Epoch 19/41, Batch 200, Loss D: 0.0358, Loss G: 0.7605
+FID at epoch 18: 220.20
+Epoch 20/41, Batch 0, Loss D: 0.0079, Loss G: 0.9811
+Epoch 20/41, Batch 100, Loss D: 0.0786, Loss G: 0.7588
+Epoch 20/41, Batch 200, Loss D: 0.0025, Loss G: 0.9675
+FID at epoch 19: 211.45
+Epoch 21/41, Batch 0, Loss D: 0.0250, Loss G: 0.9163
+Epoch 21/41, Batch 100, Loss D: 0.0656, Loss G: 0.8516
+Epoch 21/41, Batch 200, Loss D: 0.0348, Loss G: 0.7552
+FID at epoch 20: 205.46
+Epoch 22/41, Batch 0, Loss D: 0.0164, Loss G: 0.8779
+Epoch 22/41, Batch 100, Loss D: 0.0839, Loss G: 0.6302
+Epoch 22/41, Batch 200, Loss D: 0.0258, Loss G: 0.8402
+FID at epoch 21: 194.59
+Epoch 23/41, Batch 0, Loss D: 0.0415, Loss G: 0.9179
+Epoch 23/41, Batch 100, Loss D: 0.0137, Loss G: 0.8612
+Epoch 23/41, Batch 200, Loss D: 0.0155, Loss G: 0.8282
+FID at epoch 22: 176.47
+Epoch 24/41, Batch 0, Loss D: 0.0092, Loss G: 0.9253
+Epoch 24/41, Batch 100, Loss D: 0.0474, Loss G: 0.6675
+Epoch 24/41, Batch 200, Loss D: 0.0382, Loss G: 0.8419
+FID at epoch 23: 196.44
+Epoch 25/41, Batch 0, Loss D: 0.0369, Loss G: 0.8796
+Epoch 25/41, Batch 100, Loss D: 0.3062, Loss G: 0.8249
+Epoch 25/41, Batch 200, Loss D: 0.1386, Loss G: 0.4226
+FID at epoch 24: 207.21
+Epoch 26/41, Batch 0, Loss D: 0.0018, Loss G: 0.9201
+Epoch 26/41, Batch 100, Loss D: 0.0102, Loss G: 0.8259
+Epoch 26/41, Batch 200, Loss D: 0.0769, Loss G: 0.7634
+FID at epoch 25: 182.58
+Epoch 27/41, Batch 0, Loss D: 0.1171, Loss G: 0.6736
+Epoch 27/41, Batch 100, Loss D: 0.2014, Loss G: 0.7685
+Epoch 27/41, Batch 200, Loss D: 0.2693, Loss G: 0.6734
+FID at epoch 26: 177.37
+Epoch 28/41, Batch 0, Loss D: 0.0495, Loss G: 0.6576
+Epoch 28/41, Batch 100, Loss D: 0.1987, Loss G: 0.6467
+Epoch 28/41, Batch 200, Loss D: 0.1414, Loss G: 0.5168
+FID at epoch 27: 175.46
+Epoch 29/41, Batch 0, Loss D: 0.3422, Loss G: 0.5836
+Epoch 29/41, Batch 100, Loss D: 0.0548, Loss G: 0.7032
+Epoch 29/41, Batch 200, Loss D: 0.0201, Loss G: 0.7624
+FID at epoch 28: 154.40
+Epoch 30/41, Batch 0, Loss D: 0.1207, Loss G: 0.6721
+Epoch 30/41, Batch 100, Loss D: 0.1168, Loss G: 0.6301
+Epoch 30/41, Batch 200, Loss D: 0.0968, Loss G: 0.4958
+FID at epoch 29: 165.83
+Epoch 31/41, Batch 0, Loss D: 0.0329, Loss G: 0.7226
+Epoch 31/41, Batch 100, Loss D: 0.0710, Loss G: 0.8902
+Epoch 31/41, Batch 200, Loss D: 0.0663, Loss G: 0.5947
+FID at epoch 30: 197.59
+Epoch 32/41, Batch 0, Loss D: 0.0444, Loss G: 0.7528
+Epoch 32/41, Batch 100, Loss D: 0.0972, Loss G: 0.6255
+Epoch 32/41, Batch 200, Loss D: 0.0342, Loss G: 0.9708
+FID at epoch 31: 166.79
+Epoch 33/41, Batch 0, Loss D: 0.0711, Loss G: 0.7813
+Epoch 33/41, Batch 100, Loss D: 0.0292, Loss G: 0.9170
+Epoch 33/41, Batch 200, Loss D: 0.0540, Loss G: 0.6133
+FID at epoch 32: 159.95
+Epoch 34/41, Batch 0, Loss D: 0.0207, Loss G: 0.7571
+Epoch 34/41, Batch 100, Loss D: 0.0586, Loss G: 0.5563
+Epoch 34/41, Batch 200, Loss D: 0.0614, Loss G: 0.8543
+FID at epoch 33: 161.82
+Epoch 35/41, Batch 0, Loss D: 0.0613, Loss G: 0.7663
+Epoch 35/41, Batch 100, Loss D: 0.0436, Loss G: 0.6036
+Epoch 35/41, Batch 200, Loss D: 0.0651, Loss G: 0.6929
+FID at epoch 34: 170.38
+Epoch 36/41, Batch 0, Loss D: 0.0511, Loss G: 0.5248
+Epoch 36/41, Batch 100, Loss D: 0.0495, Loss G: 0.5078
+Epoch 36/41, Batch 200, Loss D: 0.1130, Loss G: 0.7709
+FID at epoch 35: 155.18
+Epoch 37/41, Batch 0, Loss D: 0.1046, Loss G: 0.8862
+Epoch 37/41, Batch 100, Loss D: 0.1691, Loss G: 0.4906
+Epoch 37/41, Batch 200, Loss D: 0.0472, Loss G: 0.5581
+FID at epoch 36: 152.91
+Epoch 38/41, Batch 0, Loss D: 0.0193, Loss G: 0.9205
+Epoch 38/41, Batch 100, Loss D: 0.0888, Loss G: 0.6626
+Epoch 38/41, Batch 200, Loss D: 0.0782, Loss G: 0.8542
+FID at epoch 37: 152.83
+Epoch 39/41, Batch 0, Loss D: 0.0556, Loss G: 0.6052
+Epoch 39/41, Batch 100, Loss D: 0.1079, Loss G: 0.7649
+Epoch 39/41, Batch 200, Loss D: 0.0310, Loss G: 0.8053
+FID at epoch 38: 144.72
+Epoch 40/41, Batch 0, Loss D: 0.0528, Loss G: 0.6066
+Epoch 40/41, Batch 100, Loss D: 0.0863, Loss G: 0.8833
+Epoch 40/41, Batch 200, Loss D: 0.2851, Loss G: 0.8525
+FID at epoch 39: 157.45
+Epoch 41/41, Batch 0, Loss D: 0.2044, Loss G: 0.8164
+Epoch 41/41, Batch 100, Loss D: 0.0481, Loss G: 0.8323
+Epoch 41/41, Batch 200, Loss D: 0.0652, Loss G: 0.5394
+FID at epoch 40: 132.71
+Generated sample grid saved as 'images/sample_grid_part2-newdata.png'
